@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Min Quiz</title>
+</head>
+<body>
+
+<h1>Quiz!</h1>
+
+<p>Hvad er 2 + 2?</p>
+<button onclick="checkAnswer(4)">4</button>
+<button onclick="checkAnswer(5)">5</button>
+
+<p id="result"></p>
+
+<script>
+function checkAnswer(answer) {
+  if (answer === 4) {
+    document.getElementById("result").innerText = "Rigtigt!";
+  } else {
+    document.getElementById("result").innerText = "Forkert!";
+  }
+}
+</script>
+
+</body>
+</html>
